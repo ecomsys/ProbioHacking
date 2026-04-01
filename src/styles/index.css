@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@import "./fonts.css";
+
+
+
+@theme {
+  /* fonts */
+  --font-inter: "Inter", ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-roboto: "Roboto", sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-sfprotxt: "SFProText", sans-serif;
+  --font-sfpro: "SFPro", sans-serif;
+  --font-geist: "Geist", sans-serif;
+  --font-uber: "UberMoveText", sans-serif;
+  --font-avant: "Avantgardectt", sans-serif;
+
+  /* Colors */
+  --color-black: #000;
+  --color-white: #fff;
+  --color-gold: #CE9D35;
+
+  --color-accent: #F24914;
+
+  --color-brand-secondary: #2A3F5F;
+  --color-brand-three: #C44D34;
+  --color-brand-vtor: #FEF7EC;
+  --color-brand-primary: #31674A;
+
+  --color-grayscale-75: #F1F1F1;
+  --color-grayscale-100: #E5E5E5;
+  --color-grayscale-200: #D3D3D3;
+  --color-grayscale-300: rgba(143, 143, 143, 0.3);
+  --color-grayscale-500: #ACACAC;
+  --color-grayscale-700: #8F8F8F;
+  --color-grayscale-825: #202020;
+  --color-grayscale-900: #525252;
+}
